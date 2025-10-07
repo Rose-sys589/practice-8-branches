@@ -1,6 +1,3 @@
 Основной проект
-<<<<<<< HEAD
 Изменение в master
-=======
 Изменение в feature/payment
->>>>>>> feature/payment
